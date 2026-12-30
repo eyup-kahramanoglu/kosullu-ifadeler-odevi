@@ -1,0 +1,16 @@
+sicaklik = int(input("Sera sıcaklığı: "))
+
+if sicaklik < 18:
+    print("Isıtıcı açıldı.")
+elif sicaklik <= 28:
+    print("Sıcaklık ideal.")
+else:
+    print("Havalandırma açıldı.")
+
+a)Hatalar:
+Satır1:int() dönüşümü eksik.
+Satır2:Sonunda ':' eksik.
+Satır4:'=<' yerine '<=' olmalı.
+Satır6else koşul almaz.
+Satır 3, 5, 7: Girinti (Tab/boşluk) eksik.
+b)28 girildiğinde çıktı:Sıcaklık ideal.
