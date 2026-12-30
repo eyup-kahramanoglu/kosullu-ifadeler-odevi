@@ -1,0 +1,9 @@
+if plaka_kayitli == "E" and saat >= 7 and saat <= 19 and bos_yer > 0:  # bilerek <= 19 yaptım
+    print("Bariyer açıldı.")
+elif plaka_kayitli == "E" and saat >= 7 and saat < 19:
+    print("Otopark dolu.")
+elif plaka_kayitli == "E":
+    print("Otopark kapalı.")
+else:
+    print("Giriş izniniz yok.")
+c)Kural ekleme:or (plaka_kayitli=="H" and saat>=17 and saat<19 and bos_yer>0).
