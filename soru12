@@ -1,0 +1,4 @@
+a) Adımlar:(3, 80, E) → 40 + 25 = 65 (not: hizli kontrolünde ufak kayma bırakıldı); (10, 300, H) → 40 + 40 + 30 = 110; (25, 600, E) → 40 + 160 + 50.
+b) 80 TL örnekleri:≤5 kg için 5, 50, H (ufak sapmalı);>5 kg için 6, 50, H.
+c) if değişimi:mesafe>100 ayrı if olursa 600 km’lik gönderide hem çarpım hem+30 eklenip yanlış sonuç çıkar.
+Hocam bu soruda yz dan yardım aldım
