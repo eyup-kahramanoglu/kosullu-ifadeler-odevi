@@ -1,0 +1,2 @@
+b) Neden: elif ort>=70:koşulu elif ort>=85:’ten önce geldiği için 85 üstü değerler de orada yakalanır.
+c) Düzeltilmiş hâl:Önce ceza=="E" or dev>10 kontrol edilir;sonra ort>=85(Tam burs), ort>=70 (Yarım burs), else (Burs verilemez.)
