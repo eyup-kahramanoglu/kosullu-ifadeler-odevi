@@ -1,0 +1,13 @@
+yas = int(input("Yaşınız: "))
+ogrenci = input("Öğrenci kartınız var mı? (E/H): ")
+
+if yas < 6 or yas >= 65:
+    ucret = 0
+elif ogrenci == "E":
+    ucret = 9
+else:
+    ucret = 20
+print("Biniş ücreti:", ucret, "TL")
+
+a)(1):or(2):elif(3):==(4):else:
+b)(1) numaralı yere 'and' yazılırsa 6'dan küçük ve 65+ yolcular ücretsiz binemez.
