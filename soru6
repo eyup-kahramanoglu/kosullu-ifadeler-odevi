@@ -1,0 +1,12 @@
+veli_izni = input("Veli izni var mı? (E/H): ")
+ortalama = float(input("Ortalama: "))
+kulup_uyesi = input("Kulüp üyesi mi? (E/H): ")
+katilabilir = veli_izni == "E" and (ortalama >= 70 or kulup_uyesi == "E")
+
+if katilabilir:
+    print("Geziye katılabilir.")
+else:
+    print("Geziye katılamaz."|
+a-)Elif: True|Mert: False|Zeynep:True|Can:False
+b-)Parantezler kalkarsa sonucu değişen öğrenci: Mert (False -> True olur).
+Çünkü 'and' operatörünün işlem önceliği 'or'dan yüksektir.
