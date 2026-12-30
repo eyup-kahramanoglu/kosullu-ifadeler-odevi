@@ -1,0 +1,14 @@
+s = int(input("Sıcaklık: "))
+
+if s >= 30:
+    print("Bol su için.")
+elif s >= 20:
+    print("Tişört yeterli.")
+elif s >= 10:
+    print("Ceket alın.")
+else:
+    print("Mont giyin.")
+a) 32 ->A:3 mesaj, B:Bol su için.
+22->A:2 mesaj, B:Tişört yeterli.
+5->A ve B:Mont giyin.
+b)Doğru olan Program B'dir.Program A'da bağımsız ifler kullanıldığı için birden fazla çıktı verir.
