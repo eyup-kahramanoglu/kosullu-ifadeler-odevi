@@ -1,0 +1,14 @@
+ortalama = float(input("Dönem puanı ortalaması: "))
+devamsizlik = int(input("Özürsüz devamsızlık (gün): "))
+
+if devamsizlik > 5:
+    print("Belge verilmez")
+elif ortalama >= 85:
+    print("Takdir Belgesi")
+elif ortalama >= 70:
+    print("Teşekkür Belgesi")
+else:
+    print("Belge verilmez")
+
+b-)Ortalama 85, devamsızlık 6 -> Belge verilmez
+Ortalama 70, devamsızlık 5 -> Teşekkür Belgesi
