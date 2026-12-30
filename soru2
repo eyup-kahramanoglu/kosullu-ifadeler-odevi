@@ -1,0 +1,12 @@
+sicaklik = int(input("Nozül sıcaklığı (°C): "))
+
+if sicaklik < 190:
+    print("Isıtılıyor, bekleyiniz.")
+elif sicaklik <= 220:
+    print("Baskı başlatıldı.")
+else:
+    print("Aşırı ısınma! Yazıcı durduruldu.")
+
+print("Kontrol tamamlandı.")
+
+b)"Kontrol tamamlandı."satırı girintisiz olduğu için karar yapısının dışındadır.Bu yüzden girilen her sıcaklık değerinde ekrana yazılır.
