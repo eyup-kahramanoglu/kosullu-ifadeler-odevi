@@ -1,0 +1,16 @@
+gun = int(input("Kitap kaç gündür sizde? "))
+
+if gun <= 15:
+    print("Teşekkürler, zamanında iade ettiniz.")
+elif gun <= 30:
+    bekleme = (gun - 15) * 2
+    print(bekleme, "gün boyunca yeni kitap alamazsınız.")
+else:
+    print("Kütüphane sorumlusu ile görüşünüz.")
+
+a)Çıktılar:
+15-> Teşekkürler, zamanında iade ettiniz.
+16-> 2 gün boyunca yeni kitap alamazsınız.
+30-> 30 gün boyunca yeni kitap alamazsınız.
+31-> Kütüphane sorumlusu ile görüşünüz.
+b)Neden:if-elif-else yapısında ilk doğru olan koşul (gun <= 15) çalışır ve diğerleri atlanır.
